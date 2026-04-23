@@ -1,0 +1,32 @@
+.o{
+    display:inline;
+    width: 30px;
+    height: 40px;
+    border-radius: 5px;
+
+}
+body{
+    text-align: center;
+    background-color: rgb(63, 9, 88);
+}
+button{
+    width: 200px;
+    height:30px;
+    border-radius: 5px;
+    background-color: rgb(255, 157, 9);
+}
+#b{
+    
+    height: 400px;
+   padding-left: 350px;
+   padding-top: 50px;
+}
+#box{
+    background-color: rgb(209, 191, 218);
+
+    width: 300px;
+    height:430px;
+    padding: 10px;
+    border-radius: 5px;
+
+}
